@@ -1,0 +1,11 @@
+{"count": 7, "unresolved_positive_abscissas": 0, "at_least_eight": "REFUTED"}
+108 exact sign queries passed
+Rejected five invalid inputs
+Degrees 64 52 6 resolved positive x 12 sign sum 2
+Squared radius 3 count 7 higher count rejected
+Degrees 64 52 6 resolved positive x 10 sign sum 0
+Squared radius 21 count 5 higher count rejected
+Symmetric projection correctly flagged as incomplete
+Equilateral branches, transverse signs and chord derivatives exact
+Other chart, core squared 3 isolated positive projections 12 equilibria 7
+Other chart, core squared 21 isolated positive projections 10 equilibria 5
